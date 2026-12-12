@@ -1,0 +1,24 @@
+{
+  "name": "qubithost-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for the QubitHost API: manage virtual machines, power, snapshots, backups, console and reseller resources.",
+  "type": "module",
+  "bin": {
+    "qubithost-mcp": "src/server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "qubithost",
+    "vps",
+    "api"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RealmiRoblox/qubithost-mcp.git"
+  }
+}
